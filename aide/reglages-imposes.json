@@ -1,0 +1,14 @@
+{
+  "verification-method": "use-temporary-password",
+  "approve-mode": "password",
+  "temporary-password-length": "8",
+  "allow-numeric-one-time-password": "Y",
+  "enable-check-update": "N",
+  "allow-auto-update": "N",
+  "allow-remote-config-modification": "N",
+  "hide-security-settings": "Y",
+  "hide-network-settings": "Y",
+  "hide-server-settings": "Y",
+  "hide-proxy-settings": "Y",
+  "hide-tray": "Y"
+}

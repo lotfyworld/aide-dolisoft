@@ -319,10 +319,9 @@ jobs:
           name: topmostwindow-artifacts-x64
           path: "./rustdesk"
 
-      - name: Aide Dolisoft - reglages signes et licence
+      - name: Aide Dolisoft - licence et sources
         shell: bash
         run: |
-          cp aide/custom.txt ./rustdesk/custom.txt
           cp LICENCE ./rustdesk/LICENCE-AGPL-3.0.txt 2>/dev/null || cp LICENSE ./rustdesk/LICENCE-AGPL-3.0.txt
           echo "Sources : https://github.com/${{ github.repository }}/tree/${{ github.sha }}" > ./rustdesk/SOURCES.txt
           ls -la ./rustdesk
