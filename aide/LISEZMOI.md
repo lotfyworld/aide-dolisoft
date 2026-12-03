@@ -8,7 +8,7 @@
   - nom « Aide Dolisoft » écrit dans le programme (son propre dossier de réglages et son propre canal : aucun conflit avec un RustDesk déjà installé) ;
   - la clé publique du « client personnalisé » est celle de Dolisoft (un custom.txt d'un autre éditeur est refusé) ;
   - icône de Dolisoft.
-- ``aide/reglages-imposes.json` (écrit dans le programme à la construction) impose les réglages :
+- `aide/reglages-imposes.json` (écrit dans le programme à la construction) impose les réglages :
   - mot de passe d'une fois seulement, en chiffres, 8 chiffres ;
   - entrée avec ce mot de passe, sans clic « Accepter » ;
   - pas de mise à jour automatique ;
