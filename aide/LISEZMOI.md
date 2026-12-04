@@ -13,7 +13,8 @@
   - entrée avec ce mot de passe, sans clic « Accepter » ;
   - pas de mise à jour automatique ;
   - réglages de sécurité, de réseau et de serveur cachés ;
-  - serveurs publics de RustDesk.
+  - pas de bandeau « Installer » (Aide Dolisoft ne s'installe pas comme service).
+- `aide/serveur.json` (écrit dans le programme à la construction) : adresse du serveur d'aide de Dolisoft (serveur libre `rustdesk-server`), de son relais, et sa clé publique, à la place des serveurs publics de RustDesk.
 - `.github/workflows/aide-dolisoft.yml` : construction Windows 64 bits (tirée de `flutter-build.yml`).
 
 Tout le reste est le code de RustDesk, sans changement. La licence AGPL-3.0 s'applique à ce dépôt.
